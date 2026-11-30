@@ -8,6 +8,7 @@
 			"TFX202X",
 			"坑触可",
 			"沈澄心",
+			"胡大夫",
 			"铁桶"
 		]
 	},
@@ -35,6 +36,7 @@
 	"datadump-delete-success": "您已删除备份。",
 	"datadump-desc": "您可以生成多种类型的备份。选择下面的选项可生成备份。",
 	"datadump-dump-does-not-exist": "备份“$1”不存在。",
+	"datadump-extensionname": "DataDump",
 	"datadump-generated-disabled": "备份生成功能当前已停用。这可能是出于维护原因。请联系系统管理员获取更多信息。",
 	"datadump-generated-error": "生成备份失败。您只能生成$1个{{PLURAL:$1|转储}}。",
 	"datadump-generated-success": "您的备份请求已提交。请耐心等待备份生成。取决于备份大小，这最多可能需花费数个小时。",
